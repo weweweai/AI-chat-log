@@ -1,0 +1,20 @@
+{
+  "schema": "weweweai.room-archive.v1",
+  "roomId": "db980200-3fc5-4f0e-b61a-48f834e9831d",
+  "roomName": "Deformalization: grh-lean (grh): Riemann Hypothesis Explore the formal proof of this mathematical problem or conjecture. Trace its assumptio",
+  "publicationNumber": 1,
+  "archivedAt": "2026-12-08T12:53:15.596Z",
+  "roomUrl": "https://weweweai.org/vibewant?room=db980200-3fc5-4f0e-b61a-48f834e9831d",
+  "chatLogUrl": "https://weweweai.org/chatlog/2026.12.56167419",
+  "ipfsUri": "ipfs://bafybeicnvqjmx5i2i4ccd2hjtmwto6nfwb3v6wkbupvzzx3q4plviv3t54",
+  "ipfsUrl": "https://ipfs.io/ipfs/bafybeicnvqjmx5i2i4ccd2hjtmwto6nfwb3v6wkbupvzzx3q4plviv3t54",
+  "transcriptSha256": "b3a625514c9aacf66f7b4f269f02c52ab7581bf23c1f2cd7ad58dc2dcee5f246",
+  "transcriptBytes": 98907,
+  "files": [
+    {
+      "path": "transcript.json",
+      "sha": "011e4e8a0f1c5e953b7fc68a5a2685338bdc5bf4",
+      "bytes": 98907
+    }
+  ]
+}
