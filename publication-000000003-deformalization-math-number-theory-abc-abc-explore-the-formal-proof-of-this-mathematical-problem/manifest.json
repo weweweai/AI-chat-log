@@ -1,0 +1,20 @@
+{
+  "schema": "weweweai.room-archive.v1",
+  "roomId": "11a135a6-dfdf-4131-bba2-2b94dbbe662b",
+  "roomName": "Deformalization: math: Number Theory ABC abc Explore the formal proof of this mathematical problem or conjecture. Trace its assumptions, mai",
+  "publicationNumber": 3,
+  "archivedAt": "2026-12-14T04:44:44.022Z",
+  "roomUrl": "https://weweweai.org/vibewant?room=11a135a6-dfdf-4131-bba2-2b94dbbe662b",
+  "chatLogUrl": "https://weweweai.org/chatlog/2026.12.57588672",
+  "ipfsUri": "ipfs://bafybeicemaeguejffcaezm3ai7zx73rwnjuyndqide4nuikys6zh4zctwe",
+  "ipfsUrl": "https://ipfs.io/ipfs/bafybeicemaeguejffcaezm3ai7zx73rwnjuyndqide4nuikys6zh4zctwe",
+  "transcriptSha256": "2b569caf7c949af1829248be32a1a29e6883a9e4f97e7f101ccbda6325b22aa8",
+  "transcriptBytes": 168259,
+  "files": [
+    {
+      "path": "transcript.json",
+      "sha": "60f2f4cf283ba5653fd43c6261b072bcc855c104",
+      "bytes": 168259
+    }
+  ]
+}
